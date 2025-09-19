@@ -1,8 +1,10 @@
 #include <iostream>
 #include <cstdlib>
+#include <ctime>
 using namespace std;
 
 int main() {
+    srand(time(0));
     int card = rand() % 52;
     int rank = card % 13;
     int suit = card / 13;
@@ -26,7 +28,6 @@ int main() {
     }
 
     cout << " of ";
-
     switch(suit) {
         case 0:
             cout << "Clubs";
